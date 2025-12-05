@@ -1,0 +1,223 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-12-05T01:17:10.811Z",
+        "line": 27,
+        "name": "As a user, I want to go to the Guru99 Website,",
+        "description": "so that I can purchase four baby toys from the Website\nand get the associate order ID number",
+        "id": "guru99-website-payment-gateway-testing;as-a-user--i-want-to-go-to-the-guru99-website-;;2",
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 992200,
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "Open the browser",
+            "match": {
+              "location": "com.stepdef.StepDef.open_the_browser()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "Pass the Guru99 website URL \"https://demo.guru99.com/payment-gateway/index.php\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"https://demo.guru99.com/payment-gateway/index.php\"",
+                  "offset": 28
+                }
+              ],
+              "location": "com.stepdef.StepDef.pass_the_guru99_website_url(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "Click on Quantity and Select Quantity",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_quantity_and_select_quantity()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 496200,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "Click on cross on the Pop-Up window",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_cross_on_the_pop_up_window()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 495600,
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "Click on BUY NOW button",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_buy_now_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 167200,
+              "status": "passed"
+            },
+            "line": 15,
+            "name": "Pass on Card Number \"1111222211112222\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"1111222211112222\"",
+                  "offset": 20
+                }
+              ],
+              "location": "com.stepdef.StepDef.pass_on_card_number(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 16,
+            "name": "Select the Expiration Month",
+            "match": {
+              "location": "com.stepdef.StepDef.select_the_expiration_month()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 495800,
+              "status": "passed"
+            },
+            "line": 17,
+            "name": "Select the Expiration Year",
+            "match": {
+              "location": "com.stepdef.StepDef.select_the_expiration_year()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 18,
+            "name": "Pass CVV code \"538\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"538\"",
+                  "offset": 14
+                }
+              ],
+              "location": "com.stepdef.StepDef.pass_cvv_code(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 495900,
+              "status": "passed"
+            },
+            "line": 19,
+            "name": "Click on Pay button",
+            "match": {
+              "location": "com.stepdef.StepDef.click_on_pay_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 20,
+            "name": "Validate Payment is Successfull",
+            "match": {
+              "location": "com.stepdef.StepDef.validate_payment_is_successfull()"
+            },
+            "keyword": "Then "
+          },
+          {
+            "result": {
+              "duration": 496000,
+              "status": "passed"
+            },
+            "line": 21,
+            "name": "Validate Order ID is Visible",
+            "match": {
+              "location": "com.stepdef.StepDef.validate_order_id_is_visible()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 22,
+            "name": "Get the Order ID number",
+            "match": {
+              "location": "com.stepdef.StepDef.get_the_order_id_number()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 23,
+            "name": "Quit all browser",
+            "match": {
+              "location": "com.stepdef.StepDef.quit_all_browser()"
+            },
+            "keyword": "Given "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@functional"
+          },
+          {
+            "name": "@TC1"
+          },
+          {
+            "name": "@smoke"
+          }
+        ]
+      }
+    ],
+    "name": "Guru99 Website Payment Gateway testing",
+    "description": "Description: User should have access to a browser and URL to the Guru99 Website",
+    "id": "guru99-website-payment-gateway-testing",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/Guru99Payment.feature",
+    "tags": [
+      {
+        "name": "@functional",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]
